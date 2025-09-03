@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Submit Paper | AIMS Medical Journal</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Navbar -->
+  <nav class="bg-white shadow">
+    <div class="container mx-auto px-4 flex justify-between items-center py-3">
+      <div class="flex items-center">
+        <img src="assets/logo.svg" alt="AIMS Medical Journal" class="h-10 w-auto mr-3 inline-block align-middle">
+        <a href="index.html" class="font-bold text-xl text-blue-700">AIMS Medical Journal</a>
+      </div>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+        <li><a href="issues.html" class="hover:text-blue-600">Issues</a></li>
+        <li><a href="submit.html" class="hover:text-blue-600">Submit Paper</a></li>
+        <li><a href="editorial.html" class="hover:text-blue-600">Editorial Board</a></li>
+        <li><a href="contact.html" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- Submission Instructions -->
+  <section class="container mx-auto px-4 py-12 max-w-xl">
+    <h2 class="text-2xl font-bold text-blue-700 mb-4 text-center">Submit Your Manuscript</h2>
+    <p class="mb-6 text-gray-700 text-center">Authors are invited to submit original research, review articles, and case studies in the field of medicine and occupational therapy. Please ensure your manuscript adheres to our <a href="#" class="text-blue-600 underline">submission guidelines</a>.</p>
+    <div class="bg-white rounded shadow p-6">
+      <form action="mailto:editor@aimsmedjournal.org" method="POST" enctype="text/plain" class="space-y-4">
+        <div>
+          <label for="authorName" class="block font-medium mb-1">Your Name</label>
+          <input type="text" id="authorName" name="Author Name" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:border-blue-500">
+        </div>
+        <div>
+          <label for="authorEmail" class="block font-medium mb-1">Your Email</label>
+          <input type="email" id="authorEmail" name="Author Email" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:border-blue-500">
+        </div>
+        <div>
+          <label for="manuscriptTitle" class="block font-medium mb-1">Manuscript Title</label>
+          <input type="text" id="manuscriptTitle" name="Manuscript Title" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:border-blue-500">
+        </div>
+        <div>
+          <label for="message" class="block font-medium mb-1">Message</label>
+          <textarea id="message" name="Message" rows="4" class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:border-blue-500"></textarea>
+        </div>
+        <div>
+          <label class="block font-medium mb-1">Upload Manuscript (PDF)</label>
+          <input type="file" name="Manuscript PDF" accept=".pdf" class="w-full">
+        </div>
+        <button type="submit" class="bg-blue-700 text-white px-6 py-2 rounded font-semibold hover:bg-blue-800 transition w-full mt-4">Send Submission</button>
+      </form>
+      <p class="mt-4 text-xs text-gray-500 text-center">Alternatively, email your manuscript to <a href="mailto:editor@aimsmedjournal.org" class="text-blue-600 underline">editor@aimsmedjournal.org</a></p>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-gray-100 py-4 mt-12 text-center text-gray-500 text-sm">
+    © 2025 AIMS Medical Journal. All Rights Reserved.
+  </footer>
+</body>
+</html>
